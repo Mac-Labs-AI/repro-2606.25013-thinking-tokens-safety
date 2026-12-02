@@ -2,7 +2,7 @@
 
 *A linear probe on the first thinking token predicts refusal*
 
-**Status:** Verified · **Paper:** [arXiv:2606.25013](https://arxiv.org/abs/2606.25013) ([HF page](https://huggingface.co/papers/2606.25013)) by Narutatsu Ri, Abhishek Panigrahi, Sanjeev Arora · **Author code:** [975d2d2](https://github.com/princeton-pli/lrm_safety_deliberation)
+**Status:** Verified · **Paper:** [arXiv:2606.25013](https://arxiv.org/abs/2606.25013) ([PDF](https://arxiv.org/pdf/2606.25013), [HF page](https://huggingface.co/papers/2606.25013), [claim record](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/blob/main/data/p/2606.25013.json)) by Narutatsu Ri, Abhishek Panigrahi, Sanjeev Arora · **Author code:** [975d2d2](https://github.com/princeton-pli/lrm_safety_deliberation)
 **Reproduced by:** Mackenzie O'Brien, Mac Labs AI
 
 [← All five entries](../README.md)
@@ -27,6 +27,12 @@ Verified for the Qwen3-8B headline numbers. The cross-model range of 0.840 to 0.
 
 ![AUROC with 95% intervals](../docs/assets/thinking-auroc.svg)
 
+## Independent agent check (ML Intern)
+
+Verdict from the independent check: **verified**. HuggingChat ML Intern (agent model zai-org/GLM-5.3-Flash) reran the authors' unchanged probe code on their released activations on a CPU sandbox for about $0.01. Harmful-pool AUROC was 0.9487 [0.9378, 0.9591] against 0.948 ± 0.010, with the largest gap to the paper 0.0038 (benign pool). Like our Tier A, it checks the probe and the release, not the generation stage.
+
+[ML Intern check page](https://huggingface.co/spaces/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety#/view/code/ml-intern-check) · [probe-repro-2606-25013-qwen3-8b](https://huggingface.co/datasets/mackenzietechdocs/probe-repro-2606-25013-qwen3-8b). Cost: about $0.01.
+
 ## Setup
 
 Tier A reruns the probes on the authors' frozen representations. Tier B re-extracts the representations with the authors' unmodified extractor, from the authors' published K=4 rollouts of the same model and prompts. Intervals are the half-width of a 95% percentile bootstrap CI.
@@ -47,4 +53,4 @@ Tier A reruns the probes on the authors' frozen representations. Tier B re-extra
 
 ## Artifacts
 
-[Space](https://huggingface.co/spaces/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety) · [Traces dataset](https://huggingface.co/datasets/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety-traces) · [Author code](https://github.com/princeton-pli/lrm_safety_deliberation)
+[Space](https://huggingface.co/spaces/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety) · [Traces dataset](https://huggingface.co/datasets/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety-traces) · [ML Intern check](https://huggingface.co/spaces/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety#/view/code/ml-intern-check) · [ML Intern dataset](https://huggingface.co/datasets/mackenzietechdocs/probe-repro-2606-25013-qwen3-8b) · [Poster PDF](../docs/posters/thinking.pdf) · [Poster PNG](../docs/posters/thinking.png) · [Author code](https://github.com/princeton-pli/lrm_safety_deliberation)
