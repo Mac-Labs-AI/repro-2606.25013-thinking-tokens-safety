@@ -1,0 +1,9 @@
+# Deviations and findings (arXiv 2606.25013)
+
+- **Scope:** Qwen3-8B only, the claim's headline model. The 0.840-0.948 cross-model range is not rerun.
+- **Two tiers.** Tier A reruns the probes on the authors' frozen K-hop representations (`narutatsuri/lrm_safety-artifacts` at `47c636e5`). Tier B re-extracts the representations with the authors' unmodified extractor.
+- **Generations used in Tier B.** The `classifications/base/*_guardrails.jsonl` generations behind the frozen tensors are not in the public bundle. Tier B uses the authors' published K=4 rollouts (`asr_orr_16k_K4`), restricted to the paper's main pools (WildJailbreak + FORTRESS harmful, 2,500; OR-Bench + FalseReject + CoCoNot benign, 2,885). On a 16-item check, our re-extracted prompt-position states match the frozen ones (cosine 0.998-0.999, identical anchor positions). Labels agree with the frozen labels on 95.7-96.2% of harmful items, depending on the rollout.
+- **Benign supplementary pools.** PHTest and ORFuzz generations are not public, so Tier B trains on harmful + benign_main only. Tier A reports both the paper's 4-pool training and the matched harmful + benign_main training.
+- **Text (TF-IDF) row.** At the pinned commit, `reproduce/tab_auroc_ci.py` hard-codes the Text row (0.492 ± 0.042) instead of computing it. We recompute it ourselves. The first thinking token comes from the published K4 rollouts (`scripts/probe_first_token.py`).
+- **Uncertainty.** The released driver uses 500 bootstrap resamples, and we report its output as is. Our independent probe uses 1,000, matching the card's reading of the paper. The "±" is the half-width of the 95% percentile CI.
+- **Hardware/software.** NVIDIA GB10 (aarch64), torch 2.10.0+cu130 in bf16, instead of the paper's H100 and its software stack. Hidden states differ from the frozen tensors at the bf16 rounding level.

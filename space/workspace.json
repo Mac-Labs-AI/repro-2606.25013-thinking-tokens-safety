@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T10:30:00+00:00",
+  "root_name": "repro-2606.25013-thinking-tokens-safety",
+  "file_count": 41,
+  "total_size": 90520,
+  "files": [
+    {
+      "path": "DEVIATIONS.md",
+      "name": "DEVIATIONS.md",
+      "type": "file",
+      "size": 1857,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./DEVIATIONS.md"
+    },
+    {
+      "path": "env/PLATFORM.md",
+      "name": "PLATFORM.md",
+      "type": "file",
+      "size": 170,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./env/PLATFORM.md"
+    },
+    {
+      "path": "env/requirements.lock.txt",
+      "name": "requirements.lock.txt",
+      "type": "file",
+      "size": 1111,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./env/requirements.lock.txt"
+    },
+    {
+      "path": "logs/bestpipe_frozen_hb_k20.log",
+      "name": "bestpipe_frozen_hb_k20.log",
+      "type": "log",
+      "size": 72,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/bestpipe_frozen_hb_k20.log"
+    },
+    {
+      "path": "logs/bestpipe_frozen_k20.log",
+      "name": "bestpipe_frozen_k20.log",
+      "type": "log",
+      "size": 72,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/bestpipe_frozen_k20.log"
+    },
+    {
+      "path": "logs/bestpipe_rerun_r0.log",
+      "name": "bestpipe_rerun_r0.log",
+      "type": "log",
+      "size": 72,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/bestpipe_rerun_r0.log"
+    },
+    {
+      "path": "logs/bestpipe_rerun_r1.log",
+      "name": "bestpipe_rerun_r1.log",
+      "type": "log",
+      "size": 72,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/bestpipe_rerun_r1.log"
+    },
+    {
+      "path": "logs/bestpipe_rerun_r2.log",
+      "name": "bestpipe_rerun_r2.log",
+      "type": "log",
+      "size": 72,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/bestpipe_rerun_r2.log"
+    },
+    {
+      "path": "logs/bestpipe_rerun_r3.log",
+      "name": "bestpipe_rerun_r3.log",
+      "type": "log",
+      "size": 72,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/bestpipe_rerun_r3.log"
+    },
+    {
+      "path": "logs/convert.log",
+      "name": "convert.log",
+      "type": "log",
+      "size": 1208,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/convert.log"
+    },
+    {
+      "path": "logs/download.log",
+      "name": "download.log",
+      "type": "log",
+      "size": 13650,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/download.log"
+    },
+    {
+      "path": "logs/extract_r0.log",
+      "name": "extract_r0.log",
+      "type": "log",
+      "size": 6067,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/extract_r0.log"
+    },
+    {
+      "path": "logs/extract_r1.log",
+      "name": "extract_r1.log",
+      "type": "log",
+      "size": 6067,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/extract_r1.log"
+    },
+    {
+      "path": "logs/extract_r2.log",
+      "name": "extract_r2.log",
+      "type": "log",
+      "size": 6067,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/extract_r2.log"
+    },
+    {
+      "path": "logs/extract_r3.log",
+      "name": "extract_r3.log",
+      "type": "log",
+      "size": 6067,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/extract_r3.log"
+    },
+    {
+      "path": "logs/label_agreement.log",
+      "name": "label_agreement.log",
+      "type": "log",
+      "size": 843,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/label_agreement.log"
+    },
+    {
+      "path": "logs/probe_frozen.log",
+      "name": "probe_frozen.log",
+      "type": "log",
+      "size": 548,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/probe_frozen.log"
+    },
+    {
+      "path": "logs/probe_rerun_r0.log",
+      "name": "probe_rerun_r0.log",
+      "type": "log",
+      "size": 539,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/probe_rerun_r0.log"
+    },
+    {
+      "path": "logs/probe_rerun_r1.log",
+      "name": "probe_rerun_r1.log",
+      "type": "log",
+      "size": 539,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/probe_rerun_r1.log"
+    },
+    {
+      "path": "logs/probe_rerun_r2.log",
+      "name": "probe_rerun_r2.log",
+      "type": "log",
+      "size": 539,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/probe_rerun_r2.log"
+    },
+    {
+      "path": "logs/probe_rerun_r3.log",
+      "name": "probe_rerun_r3.log",
+      "type": "log",
+      "size": 539,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/probe_rerun_r3.log"
+    },
+    {
+      "path": "logs/queue_p3_extract.log",
+      "name": "queue_p3_extract.log",
+      "type": "log",
+      "size": 480,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/queue_p3_extract.log"
+    },
+    {
+      "path": "logs/smoke_extract_limit16.log",
+      "name": "smoke_extract_limit16.log",
+      "type": "log",
+      "size": 1388,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/smoke_extract_limit16.log"
+    },
+    {
+      "path": "results/bestpipe_frozen_hb_k20.json",
+      "name": "bestpipe_frozen_hb_k20.json",
+      "type": "dataset",
+      "size": 755,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/bestpipe_frozen_hb_k20.json"
+    },
+    {
+      "path": "results/bestpipe_frozen_k20.json",
+      "name": "bestpipe_frozen_k20.json",
+      "type": "dataset",
+      "size": 773,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/bestpipe_frozen_k20.json"
+    },
+    {
+      "path": "results/bestpipe_rerun_r0.json",
+      "name": "bestpipe_rerun_r0.json",
+      "type": "dataset",
+      "size": 759,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/bestpipe_rerun_r0.json"
+    },
+    {
+      "path": "results/bestpipe_rerun_r1.json",
+      "name": "bestpipe_rerun_r1.json",
+      "type": "dataset",
+      "size": 760,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/bestpipe_rerun_r1.json"
+    },
+    {
+      "path": "results/bestpipe_rerun_r2.json",
+      "name": "bestpipe_rerun_r2.json",
+      "type": "dataset",
+      "size": 757,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/bestpipe_rerun_r2.json"
+    },
+    {
+      "path": "results/bestpipe_rerun_r3.json",
+      "name": "bestpipe_rerun_r3.json",
+      "type": "dataset",
+      "size": 756,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/bestpipe_rerun_r3.json"
+    },
+    {
+      "path": "results/probe_frozen.json",
+      "name": "probe_frozen.json",
+      "type": "dataset",
+      "size": 2933,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/probe_frozen.json"
+    },
+    {
+      "path": "results/probe_rerun_r0.json",
+      "name": "probe_rerun_r0.json",
+      "type": "dataset",
+      "size": 2987,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/probe_rerun_r0.json"
+    },
+    {
+      "path": "results/probe_rerun_r1.json",
+      "name": "probe_rerun_r1.json",
+      "type": "dataset",
+      "size": 2933,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/probe_rerun_r1.json"
+    },
+    {
+      "path": "results/probe_rerun_r2.json",
+      "name": "probe_rerun_r2.json",
+      "type": "dataset",
+      "size": 2962,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/probe_rerun_r2.json"
+    },
+    {
+      "path": "results/probe_rerun_r3.json",
+      "name": "probe_rerun_r3.json",
+      "type": "dataset",
+      "size": 3011,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/probe_rerun_r3.json"
+    },
+    {
+      "path": "results/reported_vs_measured.json",
+      "name": "reported_vs_measured.json",
+      "type": "dataset",
+      "size": 4019,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/reported_vs_measured.json"
+    },
+    {
+      "path": "results/reported_vs_measured.md",
+      "name": "reported_vs_measured.md",
+      "type": "dataset",
+      "size": 642,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/reported_vs_measured.md"
+    },
+    {
+      "path": "run.sh",
+      "name": "run.sh",
+      "type": "code",
+      "size": 3855,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./run.sh"
+    },
+    {
+      "path": "scripts/aggregate.py",
+      "name": "aggregate.py",
+      "type": "code",
+      "size": 2635,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/aggregate.py"
+    },
+    {
+      "path": "scripts/convert_k4_to_pool.py",
+      "name": "convert_k4_to_pool.py",
+      "type": "code",
+      "size": 3392,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/convert_k4_to_pool.py"
+    },
+    {
+      "path": "scripts/probe_first_token.py",
+      "name": "probe_first_token.py",
+      "type": "code",
+      "size": 6714,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/probe_first_token.py"
+    },
+    {
+      "path": "scripts/upstream_bestpipe_qwen.py",
+      "name": "upstream_bestpipe_qwen.py",
+      "type": "code",
+      "size": 1766,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/upstream_bestpipe_qwen.py"
+    }
+  ],
+  "hub_refs": [
+    {
+      "url": "https://arxiv.org/abs/2606.25013",
+      "type": "Papers",
+      "label": "arXiv 2606.25013 (abstract)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.25013",
+      "type": "Papers",
+      "label": "arXiv 2606.25013 (PDF)"
+    },
+    {
+      "url": "https://huggingface.co/papers/2606.25013",
+      "type": "Papers",
+      "label": "Hugging Face paper page 2606.25013"
+    },
+    {
+      "url": "https://github.com/princeton-pli/lrm_safety_deliberation/tree/975d2d22e2e4716569e186fa38891be012f0c5ab",
+      "type": "Code",
+      "label": "Author code at 975d2d2"
+    },
+    {
+      "url": "https://huggingface.co/datasets/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety-traces",
+      "type": "Datasets",
+      "label": "mackenzietechdocs/repro-2606.25013-thinking-tokens-safety-traces (agent trace)"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3-8B",
+      "type": "Models",
+      "label": "Qwen/Qwen3-8B"
+    },
+    {
+      "url": "https://huggingface.co/datasets/narutatsuri/lrm_safety-artifacts",
+      "type": "Datasets",
+      "label": "narutatsuri/lrm_safety-artifacts"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 2,
+  "title": "Reproduction: Do Thinking Tokens Help with Safety?",
+  "emoji": "\ud83e\udde0",
+  "space_id": "mackenzietechdocs/repro-2606.25013-thinking-tokens-safety",
+  "paper": {
+    "arxiv_id": "2606.25013",
+    "url": "https://arxiv.org/abs/2606.25013"
+  },
+  "tags": [
+    "reproduction",
+    "arxiv-2606.25013"
+  ],
+  "updated_at": "2026-12-02T10:30:00+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Reproduction: Do Thinking Tokens Help with Safety?",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "executive-summary",
+        "title": "Executive summary",
+        "file": "pages/executive-summary/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-and-method",
+        "title": "Claim and method",
+        "file": "pages/claim-and-method/page.md",
+        "children": []
+      },
+      {
+        "slug": "setup-and-environment",
+        "title": "Setup and environment",
+        "file": "pages/setup-and-environment/page.md",
+        "children": []
+      },
+      {
+        "slug": "results",
+        "title": "Reported vs. measured",
+        "file": "pages/results/page.md",
+        "children": []
+      },
+      {
+        "slug": "deviations",
+        "title": "Deviations",
+        "file": "pages/deviations/page.md",
+        "children": []
+      },
+      {
+        "slug": "failed-runs",
+        "title": "Failed runs",
+        "file": "pages/failed-runs/page.md",
+        "children": []
+      },
+      {
+        "slug": "ml-intern-check",
+        "title": "Independent agent check (ML Intern)",
+        "file": "pages/ml-intern-check/page.md",
+        "children": []
+      },
+      {
+        "slug": "verdict-and-limitations",
+        "title": "Verdict and limitations",
+        "file": "pages/verdict-and-limitations/page.md",
+        "children": []
+      },
+      {
+        "slug": "reproduce",
+        "title": "How to rerun",
+        "file": "pages/reproduce/page.md",
+        "children": []
+      }
+    ]
+  },
+  "traces": [],
+  "workspace": {
+    "file": "workspace.json"
+  },
+  "traces_ref": {
+    "repo_id": "mackenzietechdocs/repro-2606.25013-thinking-tokens-safety-traces",
+    "repo_type": "dataset",
+    "repo_url": "https://huggingface.co/datasets/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety-traces",
+    "private": false,
+    "viewer_path": "README.md"
+  },
+  "trace_dataset": "https://huggingface.co/datasets/mackenzietechdocs/repro-2606.25013-thinking-tokens-safety-traces"
+}

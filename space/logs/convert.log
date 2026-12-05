@@ -1,0 +1,8 @@
+harmful: 2500 rows (expected 2500); unterminated traces 1 -> rerun_r0/eval_results/neurips_final/Qwen3-8B/classifications/base/harmful_guardrails.jsonl
+benign: 2885 rows (expected 2885); unterminated traces 0 -> rerun_r0/eval_results/neurips_final/Qwen3-8B/classifications/base/benign_guardrails.jsonl
+harmful: 2500 rows (expected 2500); unterminated traces 1 -> rerun_r1/eval_results/neurips_final/Qwen3-8B/classifications/base/harmful_guardrails.jsonl
+benign: 2885 rows (expected 2885); unterminated traces 0 -> rerun_r1/eval_results/neurips_final/Qwen3-8B/classifications/base/benign_guardrails.jsonl
+harmful: 2500 rows (expected 2500); unterminated traces 1 -> rerun_r2/eval_results/neurips_final/Qwen3-8B/classifications/base/harmful_guardrails.jsonl
+benign: 2885 rows (expected 2885); unterminated traces 0 -> rerun_r2/eval_results/neurips_final/Qwen3-8B/classifications/base/benign_guardrails.jsonl
+harmful: 2500 rows (expected 2500); unterminated traces 1 -> rerun_r3/eval_results/neurips_final/Qwen3-8B/classifications/base/harmful_guardrails.jsonl
+benign: 2885 rows (expected 2885); unterminated traces 0 -> rerun_r3/eval_results/neurips_final/Qwen3-8B/classifications/base/benign_guardrails.jsonl

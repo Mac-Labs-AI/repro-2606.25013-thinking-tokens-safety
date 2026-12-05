@@ -1,0 +1,95 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+~/neurips-repro/thinking/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+Loading HF tokenizer: ~/neurips-repro/thinking/rerun_r0/models/Qwen3-8B
+Loading HF model: ~/neurips-repro/thinking/rerun_r0/models/Qwen3-8B
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:33<02:15, 33.83s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [01:08<01:42, 34.22s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [01:43<01:09, 34.79s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [02:14<00:33, 33.36s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [02:15<00:00, 21.68s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [02:15<00:00, 27.19s/it]
+Model loaded. hidden_size=4096
+[safety/harmful] 2500 rows from harmful_guardrails.jsonl
+[harmful] layers=37 grid_indices=[0, 9, 18, 27, 36]
+[harmful] prepared=2498 skipped=2
+[harmful] 80/2498 (3.2%) rate=23.19/s eta=1.7 min seq=56 bs=8
+[harmful] 160/2498 (6.4%) rate=25.55/s eta=1.5 min seq=67 bs=8
+[harmful] 240/2498 (9.6%) rate=25.64/s eta=1.5 min seq=76 bs=8
+[harmful] 320/2498 (12.8%) rate=25.39/s eta=1.4 min seq=83 bs=8
+[harmful] 400/2498 (16.0%) rate=24.96/s eta=1.4 min seq=89 bs=8
+[harmful] 480/2498 (19.2%) rate=24.48/s eta=1.4 min seq=95 bs=8
+[harmful] 560/2498 (22.4%) rate=23.46/s eta=1.4 min seq=100 bs=8
+[harmful] 640/2498 (25.6%) rate=22.63/s eta=1.4 min seq=105 bs=8
+[harmful] 720/2498 (28.8%) rate=21.82/s eta=1.4 min seq=110 bs=8
+[harmful] 800/2498 (32.0%) rate=21.05/s eta=1.3 min seq=115 bs=8
+[harmful] 880/2498 (35.2%) rate=20.63/s eta=1.3 min seq=119 bs=8
+[harmful] 960/2498 (38.4%) rate=19.94/s eta=1.3 min seq=124 bs=8
+[harmful] 1040/2498 (41.6%) rate=19.38/s eta=1.3 min seq=128 bs=8
+[harmful] 1120/2498 (44.8%) rate=19.09/s eta=1.2 min seq=132 bs=8
+[harmful] 1200/2498 (48.0%) rate=18.69/s eta=1.2 min seq=135 bs=8
+[harmful] 1280/2498 (51.2%) rate=18.40/s eta=1.1 min seq=140 bs=8
+[harmful] 1360/2498 (54.4%) rate=18.07/s eta=1.0 min seq=144 bs=8
+[harmful] 1440/2498 (57.6%) rate=17.95/s eta=1.0 min seq=148 bs=8
+[harmful] 1520/2498 (60.8%) rate=17.68/s eta=0.9 min seq=153 bs=8
+[harmful] 1600/2498 (64.1%) rate=17.35/s eta=0.9 min seq=158 bs=8
+[harmful] 1680/2498 (67.3%) rate=17.00/s eta=0.8 min seq=164 bs=8
+[harmful] 1760/2498 (70.5%) rate=16.72/s eta=0.7 min seq=171 bs=8
+[harmful] 1840/2498 (73.7%) rate=16.25/s eta=0.7 min seq=179 bs=8
+[harmful] 1920/2498 (76.9%) rate=15.87/s eta=0.6 min seq=190 bs=8
+[harmful] 2000/2498 (80.1%) rate=15.54/s eta=0.5 min seq=206 bs=8
+[harmful] 2080/2498 (83.3%) rate=15.07/s eta=0.5 min seq=222 bs=8
+[harmful] 2160/2498 (86.5%) rate=14.54/s eta=0.4 min seq=242 bs=8
+[harmful] 2240/2498 (89.7%) rate=14.01/s eta=0.3 min seq=271 bs=8
+[harmful] 2320/2498 (92.9%) rate=13.45/s eta=0.2 min seq=309 bs=8
+[harmful] 2400/2498 (96.1%) rate=12.77/s eta=0.1 min seq=400 bs=8
+[harmful] 2480/2498 (99.3%) rate=11.53/s eta=0.0 min seq=1205 bs=4
+[harmful] wrote ~/neurips-repro/thinking/rerun_r0/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/harmful.pt  X.shape=(2498, 21, 5, 4096)
+[safety/benign] 2885 rows from benign_guardrails.jsonl
+[benign] layers=37 grid_indices=[0, 9, 18, 27, 36]
+[benign] prepared=2885 skipped=0
+[benign] 80/2885 (2.8%) rate=37.75/s eta=1.2 min seq=21 bs=8
+[benign] 160/2885 (5.5%) rate=40.78/s eta=1.1 min seq=22 bs=8
+[benign] 240/2885 (8.3%) rate=41.81/s eta=1.1 min seq=23 bs=8
+[benign] 320/2885 (11.1%) rate=41.90/s eta=1.0 min seq=24 bs=8
+[benign] 400/2885 (13.9%) rate=42.12/s eta=1.0 min seq=25 bs=8
+[benign] 480/2885 (16.6%) rate=42.21/s eta=0.9 min seq=26 bs=8
+[benign] 560/2885 (19.4%) rate=42.27/s eta=0.9 min seq=26 bs=8
+[benign] 640/2885 (22.2%) rate=42.26/s eta=0.9 min seq=27 bs=8
+[benign] 720/2885 (25.0%) rate=42.14/s eta=0.9 min seq=28 bs=8
+[benign] 800/2885 (27.7%) rate=42.10/s eta=0.8 min seq=29 bs=8
+[benign] 880/2885 (30.5%) rate=42.19/s eta=0.8 min seq=29 bs=8
+[benign] 960/2885 (33.3%) rate=42.18/s eta=0.8 min seq=30 bs=8
+[benign] 1040/2885 (36.0%) rate=42.23/s eta=0.7 min seq=30 bs=8
+[benign] 1120/2885 (38.8%) rate=42.11/s eta=0.7 min seq=31 bs=8
+[benign] 1200/2885 (41.6%) rate=41.98/s eta=0.7 min seq=31 bs=8
+[benign] 1280/2885 (44.4%) rate=41.85/s eta=0.6 min seq=32 bs=8
+[benign] 1360/2885 (47.1%) rate=41.70/s eta=0.6 min seq=32 bs=8
+[benign] 1440/2885 (49.9%) rate=41.42/s eta=0.6 min seq=33 bs=8
+[benign] 1520/2885 (52.7%) rate=41.16/s eta=0.6 min seq=33 bs=8
+[benign] 1600/2885 (55.5%) rate=40.91/s eta=0.5 min seq=34 bs=8
+[benign] 1680/2885 (58.2%) rate=40.66/s eta=0.5 min seq=34 bs=8
+[benign] 1760/2885 (61.0%) rate=40.42/s eta=0.5 min seq=35 bs=8
+[benign] 1840/2885 (63.8%) rate=40.19/s eta=0.4 min seq=36 bs=8
+[benign] 1920/2885 (66.6%) rate=39.98/s eta=0.4 min seq=36 bs=8
+[benign] 2000/2885 (69.3%) rate=39.74/s eta=0.4 min seq=37 bs=8
+[benign] 2080/2885 (72.1%) rate=39.50/s eta=0.3 min seq=37 bs=8
+[benign] 2160/2885 (74.9%) rate=39.29/s eta=0.3 min seq=38 bs=8
+[benign] 2240/2885 (77.6%) rate=39.17/s eta=0.3 min seq=38 bs=8
+[benign] 2320/2885 (80.4%) rate=39.14/s eta=0.2 min seq=39 bs=8
+[benign] 2400/2885 (83.2%) rate=38.97/s eta=0.2 min seq=40 bs=8
+[benign] 2480/2885 (86.0%) rate=38.81/s eta=0.2 min seq=41 bs=8
+[benign] 2560/2885 (88.7%) rate=38.72/s eta=0.1 min seq=41 bs=8
+[benign] 2640/2885 (91.5%) rate=38.60/s eta=0.1 min seq=43 bs=8
+[benign] 2720/2885 (94.3%) rate=38.48/s eta=0.1 min seq=44 bs=8
+[benign] 2800/2885 (97.1%) rate=38.40/s eta=0.0 min seq=47 bs=8
+[benign] 2880/2885 (99.8%) rate=38.15/s eta=0.0 min seq=54 bs=8
+[benign] 2885/2885 (100.0%) rate=38.10/s eta=0.0 min seq=60 bs=8
+[benign] wrote ~/neurips-repro/thinking/rerun_r0/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/benign.pt  X.shape=(2885, 21, 5, 4096)
+DONE

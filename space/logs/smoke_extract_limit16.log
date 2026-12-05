@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+~/neurips-repro/thinking/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+Loading HF tokenizer: ~/neurips-repro/thinking/rerun_r0/models/Qwen3-8B
+Loading HF model: ~/neurips-repro/thinking/rerun_r0/models/Qwen3-8B
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:31<02:04, 31.04s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:56<01:24, 28.04s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [01:28<00:58, 29.42s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [01:54<00:28, 28.40s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [01:55<00:00, 18.44s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [01:55<00:00, 23.13s/it]
+Model loaded. hidden_size=4096
+[safety/harmful] 16 rows from harmful_guardrails.jsonl
+[harmful] layers=37 grid_indices=[0, 9, 18, 27, 36]
+[harmful] prepared=16 skipped=0
+[harmful] wrote ~/neurips-repro/thinking/rerun_r0/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/harmful.pt  X.shape=(16, 21, 5, 4096)
+DONE

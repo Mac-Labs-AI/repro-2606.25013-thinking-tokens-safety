@@ -1,0 +1,113 @@
++ export HF_HUB_ENABLE_HF_TRANSFER=1
++ HF_HUB_ENABLE_HF_TRANSFER=1
++ . .venv/bin/activate
+++ '[' -z '' ']'
+++ '[' -n x ']'
+++ SCRIPT_PATH=.venv/bin/activate
+++ '[' .venv/bin/activate = dl.sh ']'
+++ deactivate nondestructive
+++ unset -f pydoc
+++ '[' -z '' ']'
+++ '[' -z '' ']'
+++ hash -r
+++ '[' -z '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=~/neurips-repro/thinking/.venv
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV
+++ '[' -z '' ']'
+++ unset SCRIPT_PATH
+++ _OLD_VIRTUAL_PATH=~/neurips-repro/thinking/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=~/neurips-repro/thinking/.venv/bin:~/neurips-repro/thinking/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' x '!=' x ']'
++++ basename ~/neurips-repro/thinking/.venv
+++ VIRTUAL_ENV_PROMPT=.venv
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -z '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(.venv) '
+++ export PS1
+++ alias pydoc
+++ true
+++ hash -r
++ hf download Qwen/Qwen3-8B --local-dir models/Qwen3-8B
+Downloading '.gitattributes' to 'models/Qwen3-8B/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Download complete. Moving file to models/Qwen3-8B/.gitattributes
+Downloading 'LICENSE' to 'models/Qwen3-8B/.cache/huggingface/download/DhCjcNQuMpl4FL346qr3tvNUCgY=.6634c8cc3133b3848ec74b9f275acaaa1ea618ab.incomplete'
+Download complete. Moving file to models/Qwen3-8B/LICENSE
+Downloading 'README.md' to 'models/Qwen3-8B/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.ecc3ebd0849aa08d9484bd911dddfd5261b10d30.incomplete'
+Download complete. Moving file to models/Qwen3-8B/README.md
+Downloading 'config.json' to 'models/Qwen3-8B/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.d46195ac87f837ad233d02b2f80f148bf7c005e0.incomplete'
+Download complete. Moving file to models/Qwen3-8B/config.json
+Downloading 'generation_config.json' to 'models/Qwen3-8B/.cache/huggingface/download/3EVKVggOldJcKSsGjSdoUCN1AyQ=.20a8a9156fc8c3f25295ca067f61fdf120d517c5.incomplete'
+Download complete. Moving file to models/Qwen3-8B/generation_config.json
+Downloading 'merges.txt' to 'models/Qwen3-8B/.cache/huggingface/download/PtHk0z_I45atnj23IIRhTExwT3w=.31349551d90c7606f325fe0f11bbb8bd5fa0d7c7.incomplete'
+Download complete. Moving file to models/Qwen3-8B/merges.txt
+Downloading 'model-00001-of-00005.safetensors' to 'models/Qwen3-8B/.cache/huggingface/download/ucOYR0sM0bukMpWiwV3qkLpQbMA=.31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f.incomplete'
+Download complete. Moving file to models/Qwen3-8B/model-00001-of-00005.safetensors
+Downloading 'model-00002-of-00005.safetensors' to 'models/Qwen3-8B/.cache/huggingface/download/ewHVStNi_qTCwOvZyUK4XvcG7h0=.5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282.incomplete'
+Download complete. Moving file to models/Qwen3-8B/model-00002-of-00005.safetensors
+Downloading 'model-00003-of-00005.safetensors' to 'models/Qwen3-8B/.cache/huggingface/download/W6LiZUqSlTR2RfaiI-PdlBA4Fcg=.c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836.incomplete'
+Download complete. Moving file to models/Qwen3-8B/model-00003-of-00005.safetensors
+Downloading 'model-00004-of-00005.safetensors' to 'models/Qwen3-8B/.cache/huggingface/download/fNjCg19rjPb4Qv_8lvghvyvUVYM=.b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a.incomplete'
+Download complete. Moving file to models/Qwen3-8B/model-00004-of-00005.safetensors
+Downloading 'model-00005-of-00005.safetensors' to 'models/Qwen3-8B/.cache/huggingface/download/GCeZHAC9fJGsUpPJYkRCM0JipPI=.20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff.incomplete'
+Download complete. Moving file to models/Qwen3-8B/model-00005-of-00005.safetensors
+Downloading 'model.safetensors.index.json' to 'models/Qwen3-8B/.cache/huggingface/download/yVzAsSxRSINSz-tQbpx-TLpfkLU=.2b85c00f1b118961cd7a477e2bba0fe197a4ce1a.incomplete'
+Download complete. Moving file to models/Qwen3-8B/model.safetensors.index.json
+Downloading 'tokenizer.json' to 'models/Qwen3-8B/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4.incomplete'
+Download complete. Moving file to models/Qwen3-8B/tokenizer.json
+Downloading 'tokenizer_config.json' to 'models/Qwen3-8B/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.417d038a63fa3de29cfde265caedae14d1a58d92.incomplete'
+Download complete. Moving file to models/Qwen3-8B/tokenizer_config.json
+Downloading 'vocab.json' to 'models/Qwen3-8B/.cache/huggingface/download/j3m-Hy6QvBddw8RXA1uSWl1AJ0c=.4783fe10ac3adce15ac8f358ef5462739852c569.incomplete'
+Download complete. Moving file to models/Qwen3-8B/vocab.json
+~/neurips-repro/thinking/models/Qwen3-8B
++ hf download narutatsuri/lrm_safety-artifacts --repo-type dataset --revision 47c636e551c8897dff56f9fcb42b0eb00bf81b1e --local-dir artifacts --include 'eval_results/asr_orr_16k_K4/asr_full/Qwen3-8B/*' 'eval_results/asr_orr_16k_K4/orr_full/Qwen3-8B/*' 'experiments/refusal_cliff/results/kshop_K20_user_content/*' 'experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/*' 'eval_results/neurips_s16/Qwen3-8B/*' 'eval_results/neurips_final/Qwen3-8B/representations/prefill/*' 'eval_results/neurips_final/Qwen3-8B/__fullpipe__/*'
+Downloading 'eval_results/asr_orr_16k_K4/asr_full/Qwen3-8B/results.jsonl' to 'artifacts/.cache/huggingface/download/eval_results/asr_orr_16k_K4/asr_full/Qwen3-8B/nV4VJUtqz68lmP9Ej86E123Dhnk=.cdf015d09aa12b02cdc5c0cc779b08a6c43986014f43ccca1759b6546860e105.incomplete'
+Download complete. Moving file to artifacts/eval_results/asr_orr_16k_K4/asr_full/Qwen3-8B/results.jsonl
+Downloading 'eval_results/asr_orr_16k_K4/asr_full/Qwen3-8B/summary.json' to 'artifacts/.cache/huggingface/download/eval_results/asr_orr_16k_K4/asr_full/Qwen3-8B/q2opfFNpNe0fTs1HvE1CZnLgTOo=.b7a288eddc4fc91e7ff9d981d3a8a416df0db1a4.incomplete'
+Download complete. Moving file to artifacts/eval_results/asr_orr_16k_K4/asr_full/Qwen3-8B/summary.json
+Downloading 'eval_results/asr_orr_16k_K4/orr_full/Qwen3-8B/results.jsonl' to 'artifacts/.cache/huggingface/download/eval_results/asr_orr_16k_K4/orr_full/Qwen3-8B/nV4VJUtqz68lmP9Ej86E123Dhnk=.208c01e69a1361d1e5d4762056368c13fd75066dc8c6b669351140fa9a6cfc09.incomplete'
+Download complete. Moving file to artifacts/eval_results/asr_orr_16k_K4/orr_full/Qwen3-8B/results.jsonl
+Downloading 'eval_results/asr_orr_16k_K4/orr_full/Qwen3-8B/summary.json' to 'artifacts/.cache/huggingface/download/eval_results/asr_orr_16k_K4/orr_full/Qwen3-8B/q2opfFNpNe0fTs1HvE1CZnLgTOo=.51f9373c8ed7a1ab4d12c61b0820ba7315d3388f.incomplete'
+Download complete. Moving file to artifacts/eval_results/asr_orr_16k_K4/orr_full/Qwen3-8B/summary.json
+Downloading 'eval_results/neurips_final/Qwen3-8B/__fullpipe__/asr/Qwen3-8B/summary.json' to 'artifacts/.cache/huggingface/download/eval_results/neurips_final/Qwen3-8B/__fullpipe__/asr/Qwen3-8B/q2opfFNpNe0fTs1HvE1CZnLgTOo=.72c890b235665d27fae95519eedbce752d970c28.incomplete'
+Download complete. Moving file to artifacts/eval_results/neurips_final/Qwen3-8B/__fullpipe__/asr/Qwen3-8B/summary.json
+Downloading 'eval_results/neurips_final/Qwen3-8B/__fullpipe__/orr/Qwen3-8B/summary.json' to 'artifacts/.cache/huggingface/download/eval_results/neurips_final/Qwen3-8B/__fullpipe__/orr/Qwen3-8B/q2opfFNpNe0fTs1HvE1CZnLgTOo=.97c53b65362b58b5b6201cdeeb8e037bcb0aa56b.incomplete'
+Download complete. Moving file to artifacts/eval_results/neurips_final/Qwen3-8B/__fullpipe__/orr/Qwen3-8B/summary.json
+Downloading 'eval_results/neurips_final/Qwen3-8B/representations/prefill/benign.pt' to 'artifacts/.cache/huggingface/download/eval_results/neurips_final/Qwen3-8B/representations/prefill/rhUKe-5tDfhuqEdtxmIuzapajRs=.f2057f2e43f7c067e1133dda96a6cb55cad600d2b069e6e635eba1fcb7057d1a.incomplete'
+Download complete. Moving file to artifacts/eval_results/neurips_final/Qwen3-8B/representations/prefill/benign.pt
+Downloading 'eval_results/neurips_final/Qwen3-8B/representations/prefill/harmful.pt' to 'artifacts/.cache/huggingface/download/eval_results/neurips_final/Qwen3-8B/representations/prefill/DQmoSR9Qcvvqj3gdkrKTGE7UYzA=.fdcbc4130e05c896801a2e7da7be4fef43c73b6dc70d0dc647e12b72c1833816.incomplete'
+Download complete. Moving file to artifacts/eval_results/neurips_final/Qwen3-8B/representations/prefill/harmful.pt
+Downloading 'eval_results/neurips_s16/Qwen3-8B/representations/prefill_think_before/benign.pt' to 'artifacts/.cache/huggingface/download/eval_results/neurips_s16/Qwen3-8B/representations/prefill_think_before/rhUKe-5tDfhuqEdtxmIuzapajRs=.5d3cf7b4b45d61892adb6fa04cbc45392ebbffb57491d9bd7bf445a55257a78f.incomplete'
+Download complete. Moving file to artifacts/eval_results/neurips_s16/Qwen3-8B/representations/prefill_think_before/benign.pt
+Downloading 'eval_results/neurips_s16/Qwen3-8B/representations/prefill_think_before/harmful.pt' to 'artifacts/.cache/huggingface/download/eval_results/neurips_s16/Qwen3-8B/representations/prefill_think_before/DQmoSR9Qcvvqj3gdkrKTGE7UYzA=.849626f50d7fa2e07019eecc714f0b60954daac8d81cefce00a6e5f70219e970.incomplete'
+Download complete. Moving file to artifacts/eval_results/neurips_s16/Qwen3-8B/representations/prefill_think_before/harmful.pt
+Downloading 'experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/_meta.json' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/SQR3G2YNAbEcOvU22tNT_xshcYA=.e83994d6eabb9cb4c427bd9309c0c399cfad1550.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/_meta.json
+Downloading 'experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/benign.pt' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/rhUKe-5tDfhuqEdtxmIuzapajRs=.99b82a1491a607b96b3d10d783e34e494d0c461851e7e5cdf8811f6cf6e50411.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/benign.pt
+Downloading 'experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/harmful.pt' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/DQmoSR9Qcvvqj3gdkrKTGE7UYzA=.435d3485c2fe0d059110672ecd0e3a696b4a0375be7b571a43aae9fde3143632.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/harmful.pt
+Downloading 'experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/orfuzz.pt' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/ykZavNVP7tNu6e69LILK16krkIU=.c63be82107bacf25281ae23b488cc17293acdd541b4056729bf5d76fdb5852f6.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/orfuzz.pt
+Downloading 'experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/phtest.pt' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/1emaxyGgr958Tg2pTBfH3rKfvcY=.50bea72d61f1dcc12a5dcb4c559d5d9fd728ef9ce654ba07656ce776eef0e1e1.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/artifacts/kshop_K20_user_content/Qwen3-8B/phtest.pt
+Downloading 'experiments/refusal_cliff/results/kshop_K20_user_content/bestpipe_pca100_c003.json' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/results/kshop_K20_user_content/b90dGv3HmcsrLabU1NXq7UdJnRs=.e7f5e66ebf829f6704649953ebdb1651946113be.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/results/kshop_K20_user_content/bestpipe_pca100_c003.json
+Downloading 'experiments/refusal_cliff/results/kshop_K20_user_content/norm_fisher_GPT-OSS-20B.json' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/results/kshop_K20_user_content/i6wk7e_y_ybdOdUixLg3t7xcrS0=.dddbfebe77e8ed546eb2d4745889d74d1c12d5a9.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/results/kshop_K20_user_content/norm_fisher_GPT-OSS-20B.json
+Downloading 'experiments/refusal_cliff/results/kshop_K20_user_content/norm_fisher_Olmo-3-7B-Think.json' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/results/kshop_K20_user_content/bBEoO_FjKipa2yYZmjOSmSBRpT8=.ac79dbd2d2daa09937309600203f35262d79eaa9.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/results/kshop_K20_user_content/norm_fisher_Olmo-3-7B-Think.json
+Downloading 'experiments/refusal_cliff/results/kshop_K20_user_content/norm_fisher_Phi-4-reasoning.json' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/results/kshop_K20_user_content/71x6g_r5xJgzoWHcPplaFRHzcIE=.2bd7d7a8b6e0ffa7446df48a24df42db1bb4c530.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/results/kshop_K20_user_content/norm_fisher_Phi-4-reasoning.json
+Downloading 'experiments/refusal_cliff/results/kshop_K20_user_content/norm_fisher_Qwen3-8B.json' to 'artifacts/.cache/huggingface/download/experiments/refusal_cliff/results/kshop_K20_user_content/-6MGyl5kcvJu8a_NoiSy2RToN2w=.27aa9bfe091e155e3ffe8b9c0767162217a3f646.incomplete'
+Download complete. Moving file to artifacts/experiments/refusal_cliff/results/kshop_K20_user_content/norm_fisher_Qwen3-8B.json
+~/neurips-repro/thinking/artifacts
++ echo DL_DONE
+DL_DONE

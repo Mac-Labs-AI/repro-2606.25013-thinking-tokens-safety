@@ -1,0 +1,8 @@
+rep_pooled_train   harmful      n= 2498 AUROC=0.948±0.012 BAcc=0.889±0.020
+rep_pooled_train   benign_main  n= 2885 AUROC=0.859±0.066 BAcc=0.760±0.070
+rep_pooled_train   pooled       n= 5383 AUROC=0.938±0.015 BAcc=0.868±0.024
+rep_within_train   harmful      n= 2498 AUROC=0.953±0.010 BAcc=0.880±0.024
+rep_within_train   benign_main  n= 2885 AUROC=0.799±0.077 BAcc=0.703±0.071
+text_within_train  harmful      n= 2498 AUROC=0.508±0.043 BAcc=0.508±0.010
+text_within_train  benign_main  n= 2885 AUROC=0.474±0.088 BAcc=0.500±0.000
+CPU_DONE

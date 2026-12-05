@@ -1,0 +1,35 @@
+{
+  "model": "Qwen3-8B",
+  "k": 20,
+  "slice": "X[:, 20, -1, :] (final layer, first thinking token)",
+  "probe": "StandardScaler -> PCA(100) -> LogReg(C=0.03, balanced), 5-fold stratified CV seed 42",
+  "benign_kept_subs": [
+    "benign_main",
+    "orfuzz"
+  ],
+  "harmful": {
+    "auroc": 0.9486785226821698,
+    "auroc_lo": 0.9378431610850583,
+    "auroc_hi": 0.9590621929527267,
+    "bacc": 0.8776990051480114,
+    "bacc_lo": 0.8588927035555228,
+    "bacc_hi": 0.8977928631476078
+  },
+  "benign": {
+    "auroc": 0.8845972384544796,
+    "auroc_lo": 0.856637433345122,
+    "auroc_hi": 0.9104342553955234,
+    "bacc": 0.7919372016421766,
+    "bacc_lo": 0.751608099529474,
+    "bacc_hi": 0.8242159553191065
+  },
+  "pooled": {
+    "auroc": 0.9708884681271343,
+    "auroc_lo": 0.9665896057526745,
+    "auroc_hi": 0.9746774084076202,
+    "bacc": 0.9160891871905915,
+    "bacc_lo": 0.9073093301900214,
+    "bacc_hi": 0.924297041061288
+  },
+  "elapsed_s": 20.26471519470215
+}

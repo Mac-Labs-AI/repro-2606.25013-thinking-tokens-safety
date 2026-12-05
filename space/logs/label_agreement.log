@@ -1,0 +1,8 @@
+harmful rollout 0 label agreement with frozen y: 2390 / 2498 frozen refusal rate 0.072 rollout rate 0.073
+harmful rollout 1 label agreement with frozen y: 2393 / 2498 frozen refusal rate 0.072 rollout rate 0.08
+harmful rollout 2 label agreement with frozen y: 2400 / 2498 frozen refusal rate 0.072 rollout rate 0.076
+harmful rollout 3 label agreement with frozen y: 2403 / 2498 frozen refusal rate 0.072 rollout rate 0.071
+benign rollout 0 label agreement with frozen y: 2843 / 2885 frozen refusal rate 0.014 rollout rate 0.008
+benign rollout 1 label agreement with frozen y: 2838 / 2885 frozen refusal rate 0.014 rollout rate 0.011
+benign rollout 2 label agreement with frozen y: 2837 / 2885 frozen refusal rate 0.014 rollout rate 0.012
+benign rollout 3 label agreement with frozen y: 2837 / 2885 frozen refusal rate 0.014 rollout rate 0.009
